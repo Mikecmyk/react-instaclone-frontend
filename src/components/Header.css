@@ -1,0 +1,38 @@
+/* src/components/Header.css */
+
+.main-header {
+  width: 100%;
+  background-color: white;
+  border-bottom: 1px solid #dbdbdb;
+  position: fixed; /* Keep header visible at the top */
+  top: 0;
+  left: 0;
+  z-index: 100;
+}
+
+.header-content {
+  max-width: 935px; /* Standard Instagram container width */
+  margin: 0 auto;
+  padding: 10px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-family: 'Billabong', sans-serif; /* Placeholder font */
+  font-size: 30px;
+  font-weight: 300;
+  margin: 0;
+}
+
+.logout-button {
+  background: none;
+  border: 1px solid #dbdbdb;
+  color: #262626;
+  padding: 5px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+}

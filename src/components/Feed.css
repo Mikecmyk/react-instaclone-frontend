@@ -1,0 +1,17 @@
+/* src/components/Feed.css */
+
+.feed-page {
+    padding-top: 60px; /* Space for the fixed header */
+}
+
+.feed-container {
+    max-width: 600px; /* Standard feed width */
+    margin: 20px auto; /* Center the feed */
+    padding: 0 20px;
+}
+
+.feed-status {
+    text-align: center;
+    margin-top: 80px; 
+    color: #8e8e8e;
+}

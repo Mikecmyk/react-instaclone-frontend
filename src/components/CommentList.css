@@ -1,0 +1,59 @@
+/* src/components/CommentList.css */
+
+.comment-section {
+    border-top: 1px solid #efefef;
+    padding-top: 10px;
+}
+
+.comment-list {
+    max-height: 150px; /* Limit height for scrolling */
+    overflow-y: auto;
+    margin-bottom: 10px;
+    padding-right: 5px; /* Space for scrollbar */
+}
+
+.comment-item {
+    margin-bottom: 4px;
+    font-size: 14px;
+}
+
+.comment-username {
+    font-weight: 600;
+    margin-right: 5px;
+}
+
+.comment-form {
+    display: flex;
+    padding: 5px 0;
+}
+
+.comment-input {
+    flex-grow: 1;
+    border: none;
+    padding: 8px 10px;
+    font-size: 14px;
+}
+
+.comment-input:focus {
+    outline: none;
+}
+
+.comment-submit-btn {
+    background: none;
+    border: none;
+    color: #0095f6; /* Instagram blue */
+    font-weight: 600;
+    cursor: pointer;
+    padding: 8px 10px;
+}
+
+.comment-submit-btn:disabled {
+    opacity: 0.5;
+    cursor: default;
+}
+
+.no-comments-text, .loading-text {
+    font-size: 14px;
+    color: #8e8e8e;
+    padding: 5px 0;
+}
