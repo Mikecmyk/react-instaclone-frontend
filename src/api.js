@@ -6,7 +6,9 @@ import axios from 'axios';
 const API_URL = 'http://127.0.0.1:8000/api/';
 
 const api = axios.create({
-  baseURL: API_URL,
+    // 🏆 REPLACE BASE URL WITH YOUR LIVE RENDER BACKEND URL 🏆
+    baseURL: "https://django-instaclone-backend.onrender.com/api/", 
+    withCredentials: true,
 });
 
 // 2. Interceptor to add the token to every request header
